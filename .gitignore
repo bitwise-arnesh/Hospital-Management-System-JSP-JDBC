@@ -1,0 +1,16 @@
+
+# Build and compiled files
+/build/
+/bin/
+/target/
+*.class
+
+# Eclipse workspace metadata
+.metadata/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Oracle JDBC driver (dependency must be installed separately)
+ojdbc*.jar
